@@ -1,0 +1,53 @@
+{
+  "google": {
+    "name": "Electrónica Extreme",
+    "category": "Establecimiento de reparación de artículos electrónicos",
+    "address": "2FFF+9MR, Panamá, Provincia de Panamá",
+    "phone": "6875-3688",
+    "website": "",
+    "hours": {},
+    "rating": "4.4",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Luis Diego Quirós\nLocal Guide · 88 opiniones · 230 fotos",
+        "stars": "5",
+        "text": "Excelente.  Encontrando lo buscado"
+      },
+      {
+        "name": "Luis Diego Quirós\nLocal Guide · 88 opiniones · 230 fotos",
+        "stars": "5",
+        "text": "Excelente.  Encontrando lo buscado"
+      },
+      {
+        "name": "Jorge Sanjur\nLocal Guide · 125 opiniones · 120 fotos",
+        "stars": "4",
+        "text": "Excelente atencion, gran variedad y calidad de productos"
+      },
+      {
+        "name": "Jorge Sanjur\nLocal Guide · 125 opiniones · 120 fotos",
+        "stars": "4",
+        "text": "Excelente atencion, gran variedad y calidad de productos"
+      },
+      {
+        "name": "Jorge Luis Olmos\n2 opiniones",
+        "stars": "5",
+        "text": "Muy bien la atención"
+      },
+      {
+        "name": "Jorge Luis Olmos\n2 opiniones",
+        "stars": "5",
+        "text": "Muy bien la atención"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T15:59:49.865979"
+}
